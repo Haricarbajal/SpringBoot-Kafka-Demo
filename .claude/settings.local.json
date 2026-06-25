@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(.\\\\mvnw.cmd -U clean dependency:resolve)",
+      "Read(//c/Users/estefano/AppData/Local/Temp/**)",
+      "Bash(rm -rf C8567A3D44E0FCE5858D63E7C613FFFD64A7ECCC tomcat-docbase.8080.* tomcat.8080.*)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(ls -d /c/Users/estefano/AppData/Local/Temp/*tomcat*)",
+      "Read(//c/Users/estefano/AppData/Local/Temp/C8567A3D44E0FCE5858D63E7C613FFFD64A7ECCC/**)"
+    ]
+  }
+}
